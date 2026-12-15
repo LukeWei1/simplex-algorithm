@@ -138,7 +138,7 @@ def plot_results(data, path):
 
     ax1.plot(N, [r["dantzig_ms"] for r in data], "o-", color="#1f77b4", label="Dantzig")
     ax1.plot(N, [r["bland_ms"] for r in data], "s-", color="#d62728", label="Bland")
-    #ax1.plot(N, [r["scipy_ms"] for r in data], "^--", color="#2ca02c", label="SciPy (HiGHS)")
+    ax1.plot(N, [r["scipy_ms"] for r in data], "^--", color="#2ca02c", label="SciPy (HiGHS)")
     ax1.set_xscale("log"); ax1.set_yscale("log")
     ax1.set_xlabel("Problem size N (N variables, N constraints)")
     ax1.set_ylabel("Time per solve (ms)")
